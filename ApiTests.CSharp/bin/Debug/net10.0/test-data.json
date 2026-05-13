@@ -1,0 +1,5 @@
+{
+  "delete_valid_data_id": "data_id_9",
+  "delete_invalid_data_id": "99999",
+  "delete_multiple_data_ids": ["data_id_6", "data_id_7", "data_id_8"]
+}

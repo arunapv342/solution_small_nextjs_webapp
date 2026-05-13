@@ -1,0 +1,25 @@
+{
+    "delete_valid_data_id" : "data_id_31", 
+    "delete_invalid_data_id" : 0,
+    "post_valid_data_set":{
+    "title": "Blacky",
+    "image": "https://fastly.picsum.photos/id/237/200/300.jpg?hmac=TmmQSbShHz9CdQm0NkEjx1Dyh_Y984R9LpNrpvH2D_U",
+    "keywords": ["Dog", "Dark", "pages"]
+  },
+    "post_invalid_data_set":{
+    "id": 123
+  },
+    "delete_multiple_data_ids": [
+    "data_id_4",
+    "data_id_32",
+    "data_id_7"
+  ],
+    "ui_filters": {
+    "search_existing_title":"Book",
+    "search_non_existing_title":"Rainbow",
+    "valid-keywords": ["pages", "book"],
+    "invalid-keywords": ["123"],
+    "keywords_empty_result":["book","Dog"],
+    "daterange": ["pages", "book"]
+    }
+}
